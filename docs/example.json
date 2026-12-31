@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "change_id": "9077aa6d5142237b881b414305dc05998e3da27daca1889e97be1df593eecc1e",
+  "max_bytes": 1600,
+  "used_bytes": 819,
+  "omitted_changes": 3,
+  "markdown_sha256": "7dd0297a058a4c484cd3c796611d170e9d2111599b5fb374b5483e3b9fc36409",
+  "files": [
+    {
+      "path": "src/shipping.py",
+      "kind": "modify",
+      "priority": "focus",
+      "decision": "included",
+      "section_bytes": 194
+    },
+    {
+      "path": null,
+      "kind": "add",
+      "priority": "change",
+      "decision": "protected-path",
+      "section_bytes": 0
+    },
+    {
+      "path": "assets/banner.bin",
+      "kind": "add",
+      "priority": "change",
+      "decision": "binary",
+      "section_bytes": 0
+    },
+    {
+      "path": "docs/\u8fd0\u8d39.md",
+      "kind": "add",
+      "priority": "change",
+      "decision": "included",
+      "section_bytes": 123
+    },
+    {
+      "path": "notes.txt",
+      "kind": "add",
+      "priority": "change",
+      "decision": "budget",
+      "section_bytes": 1928
+    },
+    {
+      "path": "tests/test_shipping.py",
+      "kind": "test",
+      "priority": "name-match",
+      "decision": "included",
+      "section_bytes": 196
+    }
+  ]
+}
