@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bk-git"
+dynamic = ["version"]
+description = "Reproducible Git review packets with a byte budget and a per-file decision log"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+keywords = ["git", "code-review", "diff", "context", "offline"]
+
+[project.scripts]
+bk-git = "bk_git.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bukuanhe-bl/bk-git"
+Issues = "https://github.com/bukuanhe-bl/bk-git/issues"
+
+[tool.setuptools]
+packages = ["bk_git"]
+
+[tool.setuptools.dynamic]
+version = {attr = "bk_git.__version__"}
+
+[tool.setuptools.package-data]
+bk_git = ["preview.html"]
